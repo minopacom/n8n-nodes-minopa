@@ -1,7 +1,7 @@
 {
 	"name": "n8n-nodes-minopa",
 	"version": "0.1.0",
-	"description": "n8n node for Minopa: draft, schedule and publish social media posts to Instagram, TikTok, LinkedIn, X, YouTube, Pinterest, Threads and Facebook Pages, upload media and read analytics.",
+	"description": "n8n node for Minopa: draft, schedule and publish social media posts to Instagram, TikTok, LinkedIn, X, YouTube, Pinterest, Threads, Facebook Pages and Telegram, upload media and read analytics.",
 	"license": "MIT",
 	"homepage": "https://minopa.com/en/developers",
 	"keywords": [
@@ -13,6 +13,7 @@
 		"tiktok",
 		"linkedin",
 		"youtube",
+		"telegram",
 		"scheduling"
 	],
 	"author": {
