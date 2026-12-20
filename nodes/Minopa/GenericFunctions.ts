@@ -22,6 +22,7 @@ export const PLATFORM_LABELS: Record<string, string> = {
 	linkedin: 'LinkedIn',
 	youtube: 'YouTube',
 	pinterest: 'Pinterest',
+	telegram: 'Telegram',
 };
 
 /** Post types the API accepts, per platform. */
@@ -34,6 +35,7 @@ export const POST_TYPES: Record<string, string[]> = {
 	linkedin: ['TEXT', 'IMAGE', 'VIDEO', 'ARTICLE'],
 	youtube: ['VIDEO', 'SHORT'],
 	pinterest: ['IMAGE', 'VIDEO'],
+	telegram: ['TEXT', 'MEDIA'],
 };
 
 async function baseUrl(this: Context): Promise<string> {

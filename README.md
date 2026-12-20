@@ -1,6 +1,6 @@
 # n8n-nodes-minopa
 
-This is an n8n community node for [Minopa](https://minopa.com/?utm_source=n8n-node&utm_medium=readme). It lets you draft, schedule and publish social media posts to Instagram, TikTok, Threads, Facebook Pages, X, LinkedIn, Pinterest and YouTube from your n8n workflows, upload images and videos to your Minopa media library, and read post analytics.
+This is an n8n community node for [Minopa](https://minopa.com/?utm_source=n8n-node&utm_medium=readme). It lets you draft, schedule and publish social media posts to Instagram, TikTok, Threads, Facebook Pages, X, LinkedIn, Pinterest, YouTube and Telegram from your n8n workflows, upload images and videos to your Minopa media library, and read post analytics.
 
 [n8n](https://n8n.io/) is a [fair-code licensed](https://docs.n8n.io/sustainable-use-license/) workflow automation platform.
 
